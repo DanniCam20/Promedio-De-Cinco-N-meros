@@ -51,7 +51,7 @@ PromedioCincoNumeros
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/TU-USUARIO/TU-REPOSITORIO.git
+git clone https://github.com/DanniCam20/Promedio-De-Cinco-N-meros.git
 ```
 
 2. Abrir la solución en Visual Studio.
@@ -59,16 +59,6 @@ git clone https://github.com/TU-USUARIO/TU-REPOSITORIO.git
 3. Compilar el proyecto.
 
 4. Ejecutar la aplicación con **F5**.
-
----
-
-## 📸 Captura de Pantalla
-
-Agrega aquí una imagen de tu aplicación.
-
-```md
-![Vista Principal](capturas/principal.png)
-```
 
 ---
 
